@@ -1,4 +1,4 @@
-# DevOps_Terraform 🚀
+7# DevOps_Terraform 🚀
 
 A hands-on repository documenting my journey into **DevOps, Infrastructure as Code (IaC), and AWS automation using Terraform**.
 
@@ -175,6 +175,4 @@ Through this project, I aim to strengthen my understanding of:
 
 ---
 
-⭐ If you find this repository useful, feel free to explore the code and follow my journey into DevOps and cloud engineering.
 
-*Learning by building, automating, and improving — one infrastructure deployment at a time.*
