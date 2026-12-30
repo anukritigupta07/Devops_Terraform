@@ -1,4 +1,4 @@
-# DevOps_Terraform 🚀
+# DevOps Terraform 🚀
 
 A hands-on repository documenting my journey into **DevOps, Infrastructure as Code (IaC), and AWS automation using Terraform**.
 
@@ -47,32 +47,8 @@ Before getting started, ensure you have:
 - Git installed.
 - Basic familiarity with Linux commands and cloud computing.
 
-## 🚀 Getting Started
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/anukritigupta07/Devops_Terraform.git
-cd Devops_Terraform
-```
-
-### 2. Configure AWS Credentials
-
-Configure your AWS CLI credentials using an appropriate IAM identity:
-
-```bash
-aws configure
-```
-
-Verify your AWS identity:
-
-```bash
-aws sts get-caller-identity
-```
-
-**Security note:** Never commit AWS access keys, secret keys, session tokens, or other credentials to GitHub.
-
-### 3. Initialize Terraform
+###  Initialize Terraform
 
 ```bash
 terraform init
@@ -80,7 +56,7 @@ terraform init
 
 This initializes the working directory and downloads the required provider plugins.
 
-### 4. Validate the Configuration
+###  Validate the Configuration
 
 ```bash
 terraform fmt -recursive
@@ -89,7 +65,7 @@ terraform validate
 
 These commands format Terraform files and check the configuration for errors.
 
-### 5. Preview Infrastructure Changes
+### Preview Infrastructure Changes
 
 ```bash
 terraform plan
@@ -97,7 +73,7 @@ terraform plan
 
 Review the proposed changes before creating or modifying any AWS resources.
 
-### 6. Deploy Infrastructure
+### Deploy Infrastructure
 
 ```bash
 terraform apply
@@ -105,7 +81,7 @@ terraform apply
 
 Review the execution plan and confirm the operation when prompted.
 
-### 7. View Outputs
+### View Outputs
 
 ```bash
 terraform output
@@ -113,7 +89,7 @@ terraform output
 
 This displays the outputs defined by the Terraform configuration.
 
-### 8. Clean Up Resources
+### Clean Up Resources
 
 When the resources are no longer needed:
 
